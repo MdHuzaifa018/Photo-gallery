@@ -22,7 +22,7 @@ This application fetches 30 beautiful photos from the [Lorem Picsum API](https:/
 |---|---|---|
 | React | 18+ | UI component library |
 | Vite | 5+ | Build tool & dev server |
-| Tailwind CSS | 3 | Utility-first styling |
+| Tailwind CSS | 4 | Utility-first styling |
 | Fetch API | Native | HTTP data fetching |
 | localStorage | Native | Persisting favorites |
 
