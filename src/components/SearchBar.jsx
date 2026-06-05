@@ -62,17 +62,7 @@ const SearchBar = ({ searchQuery, onSearchChange }) => {
             </svg>
           </div>
 
-          {/*
-            THE CONTROLLED INPUT
-            ──────────────────────────────────────────────────────────────────
-            id="search-input"    → matches the htmlFor on the label (accessibility)
-            type="text"          → standard text input
-            value={searchQuery}  → CONTROLLED: value is always in sync with parent state
-            onChange={...}       → called on every keystroke; passes value up to parent
-            placeholder          → hint text shown when the field is empty
-            className            → Tailwind classes for glass theme, focus ring, padding
-            ──────────────────────────────────────────────────────────────────
-          */}
+         
           <input
             id="search-input"
             type="text"
@@ -100,7 +90,7 @@ const SearchBar = ({ searchQuery, onSearchChange }) => {
               className="absolute inset-y-0 right-0 pr-4 flex items-center text-slate-500 hover:text-purple-300 transition-colors duration-200 z-10"
               aria-label="Clear search"
             >
-              {/* × symbol */}
+              {/* 🔍  symbol */}
               <svg
                 className="h-4 w-4"
                 xmlns="http://www.w3.org/2000/svg"

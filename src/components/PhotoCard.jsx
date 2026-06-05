@@ -61,11 +61,7 @@ const PhotoCard = ({ photo, isFavorited, onToggle }) => {
             ease-out
             group-hover:scale-110
           "
-          /*
-            loading="lazy" → the browser only downloads the image when it's
-            about to enter the viewport. This dramatically improves initial
-            page load time when there are 30 images.
-          */
+         
           loading="lazy"
         />
 
